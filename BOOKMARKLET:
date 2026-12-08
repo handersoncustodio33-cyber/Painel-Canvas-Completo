@@ -1,0 +1,1 @@
+javascript:(function(){var x=new XMLHttpRequest();x.onload=function(){try{eval(x.responseText)}catch(e){alert("Erro:\n"+e);console.error(e)}};x.onerror=function(){alert("Erro ao baixar o script.")};x.open("GET","https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/painel.js?"+Date.now(),true);x.send()})();
