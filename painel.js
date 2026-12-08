@@ -122,4 +122,4 @@
       const x=(canvas.width-w)/2+offsetX;
       const y=(canvas.height-h)/2+offsetY;
       
-      ctx.drawImage(sourceImage,x,y,w,h);
+      ctx.drawImage(sourceImage,x,y,w,h);})();
