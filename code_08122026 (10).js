@@ -125,7 +125,7 @@
       const y=(canvas.height-h)/2+offsetY;
       
       ctx.drawImage(sourceImage,x,y,w,h);
-      
+              
       if(noiseLevel>0){
         const imageData=ctx.getImageData(0,0,canvas.width,canvas.height);
         const data=imageData.data;
